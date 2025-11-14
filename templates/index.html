@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Library Management System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #eef2f7;
+    }
+
+    /* Header */
+    header {
+        background: #2c3e50;
+        padding: 20px;
+        color: white;
+        text-align: center;
+        font-size: 26px;
+        font-weight: bold;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1100px;
+        margin: 25px auto;
+    }
+
+    /* Card Layout */
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+        margin-bottom: 25px;
+    }
+
+    .card h2 {
+        margin-top: 0;
+        color: #34495e;
+    }
+
+    /* Form */
+    form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+
+    label {
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 5px;
+        display: block;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+
+    textarea { resize: vertical; }
+
+    .full {
+        grid-column: span 2;
+    }
+
+    .btn {
+        background: #2980b9;
+        border: none;
+        padding: 12px;
+        color: white;
+        font-size: 15px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover { background: #1f6390; }
+
+    /* Table */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+    }
+
+    table th, table td {
+        border: 1px solid #d5d5d5;
+        padding: 10px;
+        font-size: 14px;
+        text-align: left;
+    }
+
+    table th {
+        background: #34495e;
+        color: white;
+    }
+
+    /* Responsive */
+    @media(max-width: 700px) {
+        form {
+            grid-template-columns: 1fr;
+        }
+        .full {
+            grid-column: span 1;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<header>Library Management System</header>
+
+<div class="container">
+
+    <!-- Add Book -->
+    <div class="card">
+        <h2>Add New Book</h2>
+
+        <form>
+            <div>
+                <label>Book Title</label>
+                <input type="text" placeholder="Enter book title">
+            </div>
+
+            <div>
+                <label>Author</label>
+                <input type="text" placeholder="Enter author's name">
+            </div>
+
+            <div>
+                <label>Genre</label>
+                <select>
+                    <option>Fiction</option>
+                    <option>Science</option>
+                    <option>History</option>
+                    <option>Computer Science</option>
+                    <option>Biography</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Published Year</label>
+                <input type="number" placeholder="2024">
+            </div>
+
+            <div class="full">
+                <label>Description</label>
+                <textarea rows="3" placeholder="Short book description"></textarea>
+            </div>
+
+            <div class="full">
+                <button class="btn">Add Book</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Book List Table -->
+    <div class="card">
+        <h2>Book Records</h2>
+
+        <table>
+            <tr>
+                <th>S.No</th>
+                <th>Book Title</th>
+                <th>Author</th>
+                <th>Genre</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Clean Code</td>
+                <td>Robert C. Martin</td>
+                <td>Computer Science</td>
+                <td>2008</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>To Kill a Mockingbird</td>
+                <td>Harper Lee</td>
+                <td>Fiction</td>
+                <td>1960</td>
+            </tr>
+
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>

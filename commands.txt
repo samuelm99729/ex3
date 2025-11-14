@@ -1,0 +1,17 @@
+Create the Flask App
+
+Create requirements.txt 
+
+Create Dockerfile 
+
+Commands:
+
+run the flask app first ,then:
+
+docker build -t flask-docker-app .
+docker run -p 5000:5000 flask-docker-app
+docker login
+docker tag flask-docker-app samuel9965/flask-docker-app:latest 
+docker push samuel9965/flask-docker-app:latest 
+docker pull samuel9965/flask-docker-app:latest
+docker run -p 5050:5000 samuel9965/flask-docker-app:latest 
